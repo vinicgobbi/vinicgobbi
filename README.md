@@ -23,7 +23,7 @@ vinicius@github:~$ whoami
 
 ### 👋 Sobre mim
 
-- 💼 **Desenvolvedor Full-Stack (estágio) na [FAESA](https://faesa.br)** — sistemas acadêmicos e administrativos com Laravel, React e SQL Server, de APIs REST a Stored Procedures
+- 💼 **Desenvolvedor Full-Stack** — experiência com sistemas acadêmicos e administrativos em Laravel, React e SQL Server, de APIs REST a Stored Procedures
 - 🎓 **Ciência da Computação** na FAESA (2023–2026)
 - 🗳️ **Projeto pessoal:** [apuração das eleições](https://resultado.vinicgobbi.dev.br) em tempo real com os dados oficiais do TSE
 - 🐧 Linux no dia a dia — e um script para automatizar tudo que dá
@@ -40,7 +40,7 @@ vinicius@github:~$ whoami
 | [🚀 Deploy Tools](https://github.com/vinicgobbi/deploy-tools) | Deploy por releases com symlink: build no GitHub Actions, envio por SSH e rollback instantâneo | Go |
 | [📁 Extensões do Nautilus](https://github.com/vinicgobbi/nautilus-copypath) | Copiar o caminho e abrir no VS Code pelo menu de contexto do GNOME | Python |
 
-> Na FAESA, desenvolvo sistemas internos (indicações, avaliação de alunos de Medicina, agendamento de clínicas, SSO com SAML…). Eles são privados, mas estão descritos no [portfólio](https://vinicgobbi.dev.br/#projetos).
+> Na FAESA, desenvolvi sistemas internos (indicações, avaliação de alunos de Medicina, agendamento de clínicas, SSO com SAML…). Eles são privados, mas estão descritos no [portfólio](https://vinicgobbi.dev.br/#projetos).
 
 ### 🛠️ Tecnologias
 

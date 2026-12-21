@@ -23,7 +23,7 @@ vinicius@github:~$ whoami
 
 ### 👋 About me
 
-- 💼 **Full-Stack Developer (intern) at [FAESA](https://faesa.br)** — academic and administrative systems with Laravel, React and SQL Server, from REST APIs to stored procedures
+- 💼 **Full-Stack Developer** — experience with academic and administrative systems in Laravel, React and SQL Server, from REST APIs to stored procedures
 - 🎓 **Computer Science** at FAESA (2023–2026)
 - 🧩 **Open source:** plugins for [Omarchy](https://omarchy.org) (Arch + Hyprland) published on the official marketplace
 - 🐧 Linux daily driver — with a script to automate everything I can
@@ -39,7 +39,7 @@ vinicius@github:~$ whoami
 | [🐧 Environment automation](https://github.com/vinicgobbi/dots-omarchy) | Post-install scripts and dotfiles for [Linux](https://github.com/vinicgobbi/post-install) and [Windows](https://github.com/vinicgobbi/post-windows): a fresh machine ready for development | Bash · PowerShell |
 | [📁 Nautilus extensions](https://github.com/vinicgobbi?tab=repositories&q=nautilus) | Copy path, open in VS Code and open in terminal from the GNOME context menu | Python |
 
-> At FAESA I build internal systems (student referrals, medical school assessments, clinic scheduling, SAML-based SSO…). They are private, but described in my [portfolio](https://vinicgobbi.dev.br/#projetos) (in Portuguese).
+> At FAESA I built internal systems (student referrals, medical school assessments, clinic scheduling, SAML-based SSO…). They are private, but described in my [portfolio](https://vinicgobbi.dev.br/#projetos) (in Portuguese).
 
 ### 🛠️ Tech
 
